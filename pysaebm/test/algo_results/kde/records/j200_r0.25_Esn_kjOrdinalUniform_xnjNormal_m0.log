@@ -1,0 +1,13 @@
+2025-08-05 23:02:29,843 - INFO - Running kde for file: j200_r0.25_Esn_kjOrdinalUniform_xnjNormal_m0
+2025-08-05 23:02:29,845 - INFO - Number of biomarkers: 10
+2025-08-05 23:02:32,226 - INFO - Iteration 20/200, Acceptance Ratio: 60.00%, Log Likelihood: -6939.5570, Current Accepted Order: dict_values([1, 3, 5, 4, 8, 7, 9, 2, 6, 10]), 
+2025-08-05 23:02:34,569 - INFO - Iteration 40/200, Acceptance Ratio: 35.00%, Log Likelihood: -6897.5361, Current Accepted Order: dict_values([1, 2, 5, 6, 8, 7, 9, 3, 4, 10]), 
+2025-08-05 23:02:36,911 - INFO - Iteration 60/200, Acceptance Ratio: 28.33%, Log Likelihood: -6821.0164, Current Accepted Order: dict_values([1, 2, 6, 7, 8, 4, 9, 3, 5, 10]), 
+2025-08-05 23:02:39,272 - INFO - Iteration 80/200, Acceptance Ratio: 21.25%, Log Likelihood: -6821.0164, Current Accepted Order: dict_values([1, 2, 6, 7, 8, 4, 9, 3, 5, 10]), 
+2025-08-05 23:02:41,628 - INFO - Iteration 100/200, Acceptance Ratio: 18.00%, Log Likelihood: -6818.6605, Current Accepted Order: dict_values([1, 3, 6, 7, 8, 4, 9, 2, 5, 10]), 
+2025-08-05 23:02:43,982 - INFO - Iteration 120/200, Acceptance Ratio: 15.83%, Log Likelihood: -6813.0978, Current Accepted Order: dict_values([1, 2, 6, 7, 8, 4, 9, 3, 5, 10]), 
+2025-08-05 23:02:46,319 - INFO - Iteration 140/200, Acceptance Ratio: 13.57%, Log Likelihood: -6813.0978, Current Accepted Order: dict_values([1, 2, 6, 7, 8, 4, 9, 3, 5, 10]), 
+2025-08-05 23:02:48,657 - INFO - Iteration 160/200, Acceptance Ratio: 13.12%, Log Likelihood: -6811.9919, Current Accepted Order: dict_values([1, 2, 6, 7, 8, 4, 9, 3, 5, 10]), 
+2025-08-05 23:02:51,011 - INFO - Iteration 180/200, Acceptance Ratio: 11.67%, Log Likelihood: -6811.9919, Current Accepted Order: dict_values([1, 2, 6, 7, 8, 4, 9, 3, 5, 10]), 
+2025-08-05 23:02:53,356 - INFO - Iteration 200/200, Acceptance Ratio: 10.50%, Log Likelihood: -6811.9919, Current Accepted Order: dict_values([1, 2, 6, 7, 8, 4, 9, 3, 5, 10]), 
+2025-08-05 23:02:54,859 - INFO - Results saved to algo_results/kde/results/j200_r0.25_Esn_kjOrdinalUniform_xnjNormal_m0_results.json
